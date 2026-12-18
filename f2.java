@@ -1,6 +1,8 @@
-public class f1 {
-    public static void main{String[] args}{
-        System.out.println("f1 file")
+public class f2 {
+    public static void main(String[] args){
+        System.out.println("f2 file");
     }
+    
+
     
 }
